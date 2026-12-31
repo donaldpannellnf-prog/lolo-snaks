@@ -1,11 +1,22 @@
 # Lolo Snaks
 
-Standalone static landing page for a developing Life Systems Studio business. No checkout, payment, confirmed scheduling or orders. Inquiry links open the published corresponding Google Form.
+**Life Systems Studio · Concept archive**
 
-## Publish
+Preserved family-baking and treats prototype, outside the five active 2027 development divisions.
 
-Create a separate GitHub repository named `lolo-snaks`, upload the contents of this folder to its root, and enable GitHub Pages on the main branch/root directory if available for the account.
+- [Open public site](https://donaldpannellnf-prog.github.io/lolo-snaks/)
+- [Life Systems Studio](https://www.lifesystemsstudio.com/)
+- [Studio dashboard](https://donaldpannellnf-prog.github.io/lss-dashboard/)
+- [Public change history](https://donaldpannellnf-prog.github.io/lss-dashboard/updates/)
 
-## Design
+## Status
 
-Text-first landing page; visual assets are deferred at the owner’s request.
+Preserved concept prototype; feedback is concept research, not a service offer.
+
+## Maintenance
+
+Static HTML hosted on GitHub Pages from the main branch. Review changes before committing; verify the deployed page and relevant links after publishing. See the central dashboard for cross-studio release checks.
+
+## Privacy
+
+This repository is public. Do not commit private family editions, customer information, credentials, financial records or internal operational documents. External forms are separate and voluntary.
